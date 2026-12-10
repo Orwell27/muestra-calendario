@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suites Muestra Puerto · precios y disponibilidad noche a noche (página de muestra)</title>
+<style>
+
+.es{--bg:#F3EBDD;--card:#FFFBF5;--hund:#F7EFE3;--linea:#E2D5C1;--linea2:#D6C4AA;--ink:#2B1D16;--ink2:#5E4A3D;--ink3:#6E5747;
+--ciruela:#B8285F;--ciruela2:#8A1C52;--ciruela-s:#F8E8EF;--ciruela-l:#ECC6D6;
+--lava:#C2410C;--lava-t:#A6340F;--lava-s:#FFF0E3;--lava-l:#F6CFB3;
+--oro:#8A5A0B;--oro-t:#7A4F08;--oro-s:#FBF0DC;--oro-l:#EBD3A6;--crema:#FFF6EC;
+--banda:linear-gradient(125deg,#C93A14 0%,#BE2F15 30%,#AE2119 58%,#99205A 85%,#5A1E5E 100%);
+--sol:radial-gradient(circle at 35% 30%,#FFE3B0,#FFB547 50%,#FF8A2B);
+--tit:"Bricolage Grotesque Variable","Bricolage Grotesque",system-ui,sans-serif;
+--txt:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--sombra:0 22px 50px -34px rgba(90,40,20,.5);
+position:relative;background:var(--bg);color:var(--ink);font:15px/1.5 var(--txt);text-align:left;-webkit-text-size-adjust:100%}
+.es *,.es *::before,.es *::after{box-sizing:border-box}
+.es :where(p,h1,h2,h3,ul,ol,figure,table,caption){margin:0}
+.es :where(ul,ol){padding:0;list-style:none}
+.es :where(a){color:inherit;cursor:pointer}
+.es :where(input,select,button){font:inherit;color:inherit}
+.es-t{font-family:var(--tit);font-weight:750;letter-spacing:-.035em;line-height:1.08;text-wrap:balance}
+.es-n{font-family:var(--tit);font-weight:750;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.es-eti{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.es-enl{font-weight:700;color:var(--ciruela2);text-decoration:underline;text-underline-offset:3px}
+.es-nota{font-size:13.5px;color:var(--ink2)}
+.es-anot{margin-top:14px;padding:10px 12px;border:1.5px dashed var(--linea2);border-radius:12px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;color:var(--ink2)}
+
+/* cabecera */
+.es-cab{position:relative;z-index:3}
+.es-cab-in{position:relative;padding:14px 18px 22px}
+.es-marca{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:36px;font-size:14px;font-weight:700}
+.es-marca a{text-decoration:none}
+.es h1{font-size:34px;margin-top:6px}
+.es-sub{margin-top:8px;font-size:14px}
+.es-lado{display:contents}
+.es-sec{min-width:0}
+
+/* fotos de mentira */
+.es-foto{position:relative;overflow:hidden;background:var(--hund)}
+.es-foto span{position:absolute;left:8px;bottom:8px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(43,29,22,.5);padding:3px 8px;border-radius:999px;white-space:nowrap}
+.es-f1{background:radial-gradient(circle at 76% 30%,rgba(255,244,224,.75) 0 13%,rgba(255,244,224,0) 14%),linear-gradient(160deg,#EBCBA2 0%,#D9A679 55%,#B9764E 100%)}
+.es-f2{background:radial-gradient(circle at 24% 34%,rgba(255,244,224,.7) 0 12%,rgba(255,244,224,0) 13%),linear-gradient(200deg,#E7D2B4 0%,#C99B7A 55%,#9C6A5A 100%)}
+.es-f3{background:radial-gradient(circle at 60% 26%,rgba(255,244,224,.75) 0 12%,rgba(255,244,224,0) 13%),linear-gradient(170deg,#DCD3C0 0%,#C7B08C 50%,#A88462 100%)}
+
+/* suites y casas */
+.es-suites{display:grid;gap:14px}
+.es-suite h3{font-size:19px}
+.es-suite h3 a{text-decoration:none}
+.es-datos{margin-top:3px;font-size:13.5px;font-weight:650;color:var(--lava-t)}
+.es-resumen{margin-top:4px;font-size:14px;color:var(--ink2)}
+.es-calle{margin-top:1px;font-size:13.5px;color:var(--ink2)}
+.es-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.es-chips li{font-size:12px;font-weight:650;padding:4px 10px;border-radius:999px;background:var(--hund);box-shadow:inset 0 0 0 1px var(--linea);color:var(--ink2);white-space:nowrap}
+.es-suitelist{margin-top:7px;font-size:14px;color:var(--ink2);display:grid;gap:2px}
+.es-casa-ir{margin-top:9px;font-size:14px}
+.es-donde{margin-top:16px;padding-top:4px;border-top:1px solid var(--linea);font-size:14.5px;color:var(--ink2)}
+.es-donde h3,.es-cond h3{font:700 11.5px/1.3 var(--txt);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin:14px 0 6px}
+.es-lista{display:grid;gap:7px;font-size:14.5px}
+.es-lista li{position:relative;padding-left:17px}
+.es-lista li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--lava)}
+
+/* formulario */
+.es-form{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
+.es-campo{display:flex;flex-direction:column;gap:6px;min-width:0}
+.es-pax,.es-btn{grid-column:1 / -1}
+.es-input{width:100%;min-height:50px;padding:12px 12px;border:1.5px solid var(--linea2);border-radius:14px;background:var(--card);color:var(--ink);font-size:16px;font-weight:600;appearance:none;-webkit-appearance:none}
+select.es-input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1.5l6 6 6-6' fill='none' stroke='%236E5747' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.es-btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:12px 18px;border:0;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;cursor:pointer;box-shadow:0 14px 26px -16px rgba(138,28,82,.85)}
+.es-patron{margin-top:16px;font-size:13.5px;color:var(--ink2)}
+.es-url{margin-top:6px;font:12.5px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;overflow-wrap:anywhere;color:var(--ink);background:var(--hund);box-shadow:inset 0 0 0 1px var(--linea);border-radius:14px;padding:10px 12px}
+
+/* estancias ya sumadas */
+.es-estancias-l{margin-top:8px}
+.es-estancia{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"que total" "cancela ir";gap:3px 12px;align-items:center;padding:11px 0;border-top:1px solid var(--linea)}
+.es-estancia:first-child{border-top:0}
+.es-e-que{grid-area:que;font-size:14.5px;line-height:1.35}
+.es-e-que b{font-size:16.5px}
+.es-estancia:not(.es-lleno) .es-e-que b{display:block}
+.es-estancia:not(.es-lleno) .es-e-sep{display:none}
+.es-e-total{grid-area:total;font-size:19px;text-align:right}
+.es-e-cancela{grid-area:cancela;font-size:12.5px;font-weight:650;color:var(--oro-t)}
+.es-e-cancela.es-ya{font-weight:400;color:var(--ink2)}
+.es-e-ir{grid-area:ir;text-align:right}
+.es-e-ir a{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border-radius:999px;background:var(--ciruela-s);box-shadow:inset 0 0 0 1px var(--ciruela-l);color:var(--ciruela2);font-weight:700;font-size:13.5px;text-decoration:none}
+.es-lleno{grid-template-areas:"que que";color:var(--ink2)}
+.es-lleno .es-e-que b{color:var(--ink)}
+
+/* calendario */
+.es-meses{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.es-meses a{display:inline-flex;align-items:center;min-height:32px;padding:4px 12px;border-radius:999px;background:var(--hund);box-shadow:inset 0 0 0 1px var(--linea);color:var(--ink2);font-size:13px;font-weight:650;text-decoration:none}
+.es-mes{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:20px;font-size:13.5px;font-variant-numeric:tabular-nums}
+.es-mes caption{caption-side:top;text-align:left;padding-bottom:8px;line-height:1.25}
+.es-mes-n{font-family:var(--tit);font-weight:750;font-size:19px;letter-spacing:-.03em}
+.es-mes-c{font-size:13px;color:var(--ink2)}
+.es-mes th,.es-mes td{padding:7px 5px;border-top:1px solid var(--linea);text-align:right;vertical-align:middle;font-weight:400}
+.es-mes thead th{border-top:0;padding-bottom:8px;vertical-align:bottom;font-size:12px;font-weight:700;line-height:1.2}
+.es-mes thead th small{display:block;margin-top:1px;font-size:11px;font-weight:400;color:var(--ink2)}
+.es-mes th:first-child{width:33%;text-align:left;white-space:nowrap}
+.es-mes.es-de1 th:first-child{width:50%}
+.es-iso{font-size:11px;color:var(--ink3)}
+.es-dia{font-size:14.5px;font-weight:700}
+.es-sem{font-size:12.5px;color:var(--ink2)}
+.es-libre{font-weight:650}
+.es-ocupada{font-size:12.5px;color:var(--ink3)}
+.es-consultar{font-size:12.5px;font-weight:650;color:var(--lava-t)}
+.es-sinprecio{font-size:11.5px;line-height:1.25;color:var(--oro-t)}
+
+/* pie */
+.es-pie{padding:18px 18px 26px;font-size:13px;color:var(--ink2);display:grid;gap:8px}
+
+/* ═══ A · La del motor, vestida ═══ */
+.es-A .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-A .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-A .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-A .es-sub{opacity:.95}
+.es-A .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-A .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-A .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-A .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-A .es-foto{height:150px;border-radius:14px}
+.es-A .es-suite-txt{padding-top:10px}
+.es-A .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-A .es-cal{padding-left:10px;padding-right:10px}
+.es-A .es-cal>h2,.es-A .es-cal>.es-nota,.es-A .es-cal>.es-meses,.es-A .es-mes caption{padding-left:6px;padding-right:6px}
+.es-A .es-fs>*{background:var(--hund)}
+.es-A .es-pie,.es-C .es-pie{padding-bottom:86px}
+.es-A .es-ir,.es-C .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+
+/* ═══ B · Hoja de tarifas ═══ */
+.es-B{background:var(--card)}
+.es-B .es-cab::before{content:"";display:block;height:7px;background:var(--banda)}
+.es-B .es-cab-in{padding:12px 20px 22px}
+.es-B .es-cab .es-eti{margin-top:22px}
+.es-B .es-idioma{color:var(--ciruela2);text-decoration:underline;text-underline-offset:3px}
+.es-B h1{font-size:37px}
+.es-B .es-sub{color:var(--ink2);font-size:14.5px}
+.es-B .es-ir-p{margin-top:14px}
+.es-B .es-ir{font-weight:700;color:var(--ciruela2);text-decoration:underline;text-underline-offset:3px}
+.es-B .es-cuerpo{padding:0 20px 4px;counter-reset:bloque}
+.es-B .es-sec{border-top:2px solid var(--ink);padding:13px 0 28px;counter-increment:bloque}
+.es-B .es-sec>h2{display:flex;gap:10px;font:700 12px/1.3 var(--txt);letter-spacing:.09em;text-transform:uppercase;margin-bottom:14px}
+.es-B .es-sec>h2::before{content:counter(bloque,decimal-leading-zero);color:var(--lava-t)}
+.es-B .es-suites{gap:0}
+.es-B .es-suite{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--linea)}
+.es-B .es-suite:first-child{border-top:0;padding-top:0}
+.es-B .es-foto{height:84px;border-radius:6px}
+.es-B .es-foto span{left:5px;bottom:5px;padding:0;background:none;font-size:0}
+.es-B .es-foto span::before{content:"FOTO";font-size:8.5px;letter-spacing:.06em;background:rgba(43,29,22,.5);padding:2px 7px;border-radius:999px}
+.es-B .es-suite h3{font-size:20px}
+.es-B .es-datos{color:var(--ink);font-weight:650}
+.es-B .es-chips{display:block;margin-top:6px;font-size:13px;line-height:1.45;color:var(--ink2)}
+.es-B .es-chips li{display:inline;padding:0;border-radius:0;background:none;box-shadow:none;font-size:inherit;font-weight:400;white-space:normal}
+.es-B .es-chips li+li::before{content:" · "}
+.es-B .es-donde{margin-top:0}
+.es-B .es-input{border-radius:8px;border-color:var(--ink3);background:var(--card)}
+.es-B .es-btn{border-radius:8px;background:var(--ciruela2);box-shadow:none}
+.es-B .es-url{background:none;box-shadow:none;border-radius:0;border-left:3px solid var(--lava);padding:2px 0 2px 12px}
+.es-B .es-e-ir a{min-height:0;padding:0;border-radius:0;background:none;box-shadow:none;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+.es-B .es-estancia.es-nuevo{border-top-color:var(--linea2)}
+.es-B .es-meses{gap:4px 16px}
+.es-B .es-meses a{min-height:0;padding:0;border-radius:0;background:none;box-shadow:none;color:var(--ciruela2);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.es-B .es-mes{margin-top:24px}
+.es-B .es-mes thead th{border-bottom:1.5px solid var(--ink)}
+.es-B .es-mes tbody tr:first-child>*{border-top:0}
+.es-B .es-lun>*{border-top:1px solid var(--ink3)}
+.es-B .es-fs .es-sem{color:var(--ink);font-weight:700}
+.es-B .es-ocupada{font-size:10.5px;letter-spacing:.07em;text-transform:uppercase}
+.es-B .es-pie{margin:0 20px;padding:14px 0 30px;border-top:2px solid var(--ink)}
+
+/* ═══ C · El calendario a color ═══ */
+.es-C .es-cab{overflow:hidden;background:linear-gradient(180deg,#FBE9D6 0%,var(--bg) 100%)}
+.es-C .es-cab::before{content:"";position:absolute;width:190px;height:190px;right:-72px;top:-92px;border-radius:50%;background:var(--sol)}
+.es-C .es-cab-in{padding-bottom:8px}
+.es-C .es-cab .es-eti{margin-top:26px}
+.es-C .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--linea2);font-size:13px}
+.es-C h1{font-size:36px}
+.es-C h1::after{content:"";display:block;width:62px;height:6px;border-radius:3px;margin-top:13px;background:var(--banda)}
+.es-C .es-sub{margin-top:11px;color:var(--ink2)}
+.es-C .es-cuerpo{display:flex;flex-direction:column;gap:28px;padding:16px 16px 8px}
+.es-C .es-sec>h2{font-size:24px;margin-bottom:12px}
+.es-C .es-suites{gap:10px}
+.es-C .es-suite{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:10px;background:var(--card);border-radius:18px;box-shadow:inset 0 0 0 1px var(--linea)}
+.es-C .es-foto{min-height:104px;border-radius:12px}
+.es-C .es-foto span{left:6px;bottom:6px;font-size:8.5px;padding:2px 6px;letter-spacing:.03em}
+.es-C .es-suite h3{font-size:18px}
+.es-C .es-chips{gap:5px;margin-top:7px}
+.es-C .es-chips li{padding:3px 8px;font-size:11.5px}
+.es-C .es-donde{border-top:0;margin-top:6px}
+.es-C .es-reservar{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-C .es-estancias-l{display:grid;gap:8px}
+.es-C .es-estancia{padding:11px 12px 11px 14px;border:0;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--linea)}
+.es-C .es-estancia:has(.es-e-cancela:not(.es-ya)){box-shadow:inset 4px 0 0 var(--oro),inset 0 0 0 1px var(--oro-l)}
+.es-C .es-estancia.es-nuevo{margin-top:8px}
+.es-C .es-estancia.es-nuevo:first-child{margin-top:0}
+.es-C .es-e-total{font-size:21px}
+.es-C .es-e-ir a{background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));box-shadow:none;color:var(--crema)}
+.es-C .es-lleno{background:var(--hund)}
+.es-C .es-meses a{background:var(--lava-s);box-shadow:inset 0 0 0 1px var(--lava-l);color:var(--lava-t)}
+.es-C .es-mes{border-collapse:separate;border-spacing:3px;margin-left:-3px;margin-right:-3px;width:calc(100% + 6px)}
+.es-C .es-mes caption{padding-left:3px}
+.es-C .es-mes th,.es-C .es-mes td{border-top:0}
+.es-C .es-mes td{text-align:center;border-radius:9px;padding:8px 3px}
+.es-C .es-mes thead th{position:sticky;top:0;z-index:2;text-align:center;background:var(--bg);padding-top:7px}
+.es-C .es-mes thead th:first-child{text-align:left}
+.es-C .es-mes tbody th{padding-left:9px}
+.es-C .es-fs>th{box-shadow:inset 3px 0 0 var(--lava)}
+.es-C .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-C .es-libre{background:var(--oro-s);box-shadow:inset 0 0 0 1px var(--oro-l);color:var(--oro-t);font-weight:700}
+.es-C .es-ocupada{background:var(--hund);color:var(--ink3);font-size:12px}
+.es-C .es-consultar{background:var(--lava-s);box-shadow:inset 0 0 0 1px var(--lava-l)}
+.es-C .es-sinprecio{background:var(--card);box-shadow:inset 0 0 0 1px var(--oro-l)}
+
+/* ═══ En el ordenador ═══ */
+.es-ancha .es-cab-in{max-width:1180px;margin:0 auto;padding:18px 40px 32px}
+.es-ancha h1{font-size:48px}
+.es-ancha .es-sub{font-size:15.5px}
+.es-ancha .es-ir-p{display:none}
+.es-ancha .es-cuerpo{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px 28px;align-items:start;max-width:1180px;margin:0 auto;padding:26px 40px 30px}
+.es-ancha .es-lado{display:flex;flex-direction:column;gap:22px;grid-column:2;grid-row:1 / span 3;position:sticky;top:20px}
+.es-ancha .es-quien,.es-ancha .es-estancias,.es-ancha .es-cal{grid-column:1}
+.es-ancha .es-suites{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.es-ancha .es-estancia{grid-template-columns:minmax(0,1fr) auto auto auto;grid-template-areas:"que cancela total ir";gap:4px 18px}
+.es-ancha .es-lleno{grid-template-areas:"que que que que"}
+.es-ancha .es-estancia:not(.es-lleno) .es-e-que b{display:inline}
+.es-ancha .es-estancia:not(.es-lleno) .es-e-sep{display:inline}
+.es-ancha .es-tablas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 30px;align-items:start}
+.es-ancha .es-pie{max-width:1180px;margin:0 auto;padding:10px 40px 40px}
+.es-A.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-A.es-ancha .es-sec{padding:20px}
+.es-A.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-A.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-B.es-ancha .es-cab-in{padding-bottom:30px}
+.es-B.es-ancha .es-cuerpo{padding-top:0}
+.es-B.es-ancha .es-lado{gap:0}
+.es-B.es-ancha .es-suites{gap:22px}
+.es-B.es-ancha .es-suite{grid-template-columns:minmax(0,1fr);gap:10px;padding:0;border-top:0}
+.es-B.es-ancha .es-foto{height:130px}
+.es-B.es-ancha .es-pie{margin:0 auto;padding:14px 40px 40px;border-top:0}
+.es-B.es-ancha .es-pie p:first-child{border-top:2px solid var(--ink);padding-top:14px}
+.es-C.es-ancha .es-cab::before{width:300px;height:300px;right:-90px;top:-170px}
+.es-C.es-ancha .es-suite{grid-template-columns:minmax(0,1fr);grid-template-rows:130px 1fr}
+.es-C.es-ancha .es-foto{min-height:0;height:130px}
+.es-C.es-ancha .es-estancia{padding:10px 12px 10px 16px;gap:4px 12px}
+
+/* ═══ D · La A con el calendario a color ═══ */
+.es-D .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-D .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-D .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-D .es-sub{opacity:.95}
+.es-D .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-D .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-D .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-D .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-D .es-foto{height:150px;border-radius:14px}
+.es-D .es-suite-txt{padding-top:10px}
+.es-D .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-D .es-cal{padding-left:10px;padding-right:10px}
+.es-D .es-cal>h2,.es-D .es-cal>.es-nota,.es-D .es-cal>.es-meses,.es-D .es-mes caption{padding-left:6px;padding-right:6px}
+.es-D .es-pie,.es-D .es-pie{padding-bottom:86px}
+.es-D .es-ir,.es-D .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+.es-D.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-D.es-ancha .es-sec{padding:20px}
+.es-D.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-D.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-D .es-meses a{background:var(--lava-s);box-shadow:inset 0 0 0 1px var(--lava-l);color:var(--lava-t)}
+.es-D .es-mes{border-collapse:separate;border-spacing:3px;margin-left:-3px;margin-right:-3px;width:calc(100% + 6px)}
+.es-D .es-mes caption{padding-left:3px}
+.es-D .es-mes th,.es-D .es-mes td{border-top:0}
+.es-D .es-mes td{text-align:center;border-radius:9px;padding:8px 3px}
+.es-D .es-mes thead th{position:sticky;top:0;z-index:2;text-align:center;background:var(--bg);padding-top:7px}
+.es-D .es-mes thead th:first-child{text-align:left}
+.es-D .es-mes tbody th{padding-left:9px}
+.es-D .es-fs>th{box-shadow:inset 3px 0 0 var(--lava)}
+.es-D .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-D .es-libre{background:var(--oro-s);box-shadow:inset 0 0 0 1px var(--oro-l);color:var(--oro-t);font-weight:700}
+.es-D .es-ocupada{background:var(--hund);color:var(--ink3);font-size:12px}
+.es-D .es-consultar{background:var(--lava-s);box-shadow:inset 0 0 0 1px var(--lava-l)}
+.es-D .es-sinprecio{background:var(--card);box-shadow:inset 0 0 0 1px var(--oro-l)}
+.es-D .es-mes thead th{background:var(--card)}
+.es-D .es-mes caption{padding-left:9px}
+.es-D .es-ocupada{background:var(--bg)}
+/* ═══ E · La misma, con menos color ═══ */
+.es-E .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-E .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-E .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-E .es-sub{opacity:.95}
+.es-E .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-E .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-E .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-E .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-E .es-foto{height:150px;border-radius:14px}
+.es-E .es-suite-txt{padding-top:10px}
+.es-E .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-E .es-cal{padding-left:10px;padding-right:10px}
+.es-E .es-cal>h2,.es-E .es-cal>.es-nota,.es-E .es-cal>.es-meses,.es-E .es-mes caption{padding-left:6px;padding-right:6px}
+.es-E .es-pie,.es-E .es-pie{padding-bottom:86px}
+.es-E .es-ir,.es-E .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+.es-E.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-E.es-ancha .es-sec{padding:20px}
+.es-E.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-E.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-E .es-meses a{background:var(--lava-s);box-shadow:inset 0 0 0 1px var(--lava-l);color:var(--lava-t)}
+.es-E .es-mes{border-collapse:separate;border-spacing:3px;margin-left:-3px;margin-right:-3px;width:calc(100% + 6px)}
+.es-E .es-mes caption{padding-left:3px}
+.es-E .es-mes th,.es-E .es-mes td{border-top:0}
+.es-E .es-mes td{text-align:center;border-radius:9px;padding:8px 3px}
+.es-E .es-mes thead th{position:sticky;top:0;z-index:2;text-align:center;background:var(--bg);padding-top:7px}
+.es-E .es-mes thead th:first-child{text-align:left}
+.es-E .es-mes tbody th{padding-left:9px}
+.es-E .es-fs>th{box-shadow:inset 3px 0 0 var(--lava)}
+.es-E .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-E .es-libre{background:var(--oro-s);box-shadow:inset 0 0 0 1px var(--oro-l);color:var(--oro-t);font-weight:700}
+.es-E .es-ocupada{background:var(--hund);color:var(--ink3);font-size:12px}
+.es-E .es-consultar{background:var(--lava-s);box-shadow:inset 0 0 0 1px var(--lava-l)}
+.es-E .es-sinprecio{background:var(--card);box-shadow:inset 0 0 0 1px var(--oro-l)}
+.es-E .es-mes thead th{background:var(--card)}
+.es-E .es-mes caption{padding-left:9px}
+.es-E .es-ocupada{background:var(--bg)}
+.es-E .es-libre{background:none;box-shadow:none;color:var(--ink)}
+.es-E .es-sinprecio{box-shadow:none}
+
+/* ═══ F · La tabla, callada ═══ */
+.es-F .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-F .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-F .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-F .es-sub{opacity:.95}
+.es-F .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-F .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-F .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-F .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-F .es-foto{height:150px;border-radius:14px}
+.es-F .es-suite-txt{padding-top:10px}
+.es-F .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-F .es-cal{padding-left:10px;padding-right:10px}
+.es-F .es-cal>h2,.es-F .es-cal>.es-nota,.es-F .es-cal>.es-meses,.es-F .es-mes caption{padding-left:6px;padding-right:6px}
+.es-F .es-pie,.es-C .es-pie{padding-bottom:86px}
+.es-F .es-ir,.es-C .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+.es-F.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-F.es-ancha .es-sec{padding:20px}
+.es-F.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-F.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-F .es-mes th,.es-F .es-mes td{padding:6px 5px}
+.es-F .es-mes td{text-align:center}
+.es-F .es-mes thead th{position:sticky;top:0;z-index:2;background:var(--card);text-align:center}
+.es-F .es-mes thead th:first-child{text-align:left}
+.es-F .es-libre{font-weight:600}
+.es-F .es-ocupada{color:var(--ink3);font-size:12px}
+.es-F .es-consultar{color:var(--lava-t)}
+.es-F .es-sinprecio{font-size:12px}
+.es-F .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-F .es-lun>*{border-top-color:var(--linea2)}
+/* ═══ G · Meses plegados ═══ */
+.es-G .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-G .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-G .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-G .es-sub{opacity:.95}
+.es-G .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-G .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-G .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-G .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-G .es-foto{height:150px;border-radius:14px}
+.es-G .es-suite-txt{padding-top:10px}
+.es-G .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-G .es-cal{padding-left:10px;padding-right:10px}
+.es-G .es-cal>h2,.es-G .es-cal>.es-nota,.es-G .es-cal>.es-meses,.es-G .es-mes caption{padding-left:6px;padding-right:6px}
+.es-G .es-pie,.es-C .es-pie{padding-bottom:86px}
+.es-G .es-ir,.es-C .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+.es-G.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-G.es-ancha .es-sec{padding:20px}
+.es-G.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-G.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-G .es-mes th,.es-G .es-mes td{padding:6px 5px}
+.es-G .es-mes td{text-align:center}
+.es-G .es-mes thead th{position:sticky;top:0;z-index:2;background:var(--card);text-align:center}
+.es-G .es-mes thead th:first-child{text-align:left}
+.es-G .es-libre{font-weight:600}
+.es-G .es-ocupada{color:var(--ink3);font-size:12px}
+.es-G .es-consultar{color:var(--lava-t)}
+.es-G .es-sinprecio{font-size:12px}
+.es-G .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-G .es-lun>*{border-top-color:var(--linea2)}
+.es-G .es-plie{border-top:1px solid var(--linea2)}
+.es-G .es-tablas>.es-mes+.es-plie{margin-top:16px}
+.es-G .es-plie:last-child{border-bottom:1px solid var(--linea2)}
+.es-G .es-plie summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:0 6px;cursor:pointer;list-style:none}
+.es-G .es-plie summary::-webkit-details-marker{display:none}
+.es-G .es-plie-n{font-family:var(--tit);font-weight:750;font-size:19px;letter-spacing:-.03em}
+.es-G .es-plie-ver{font-size:13px;font-weight:650;color:var(--ciruela2)}
+.es-G .es-plie[open] .es-plie-ver{display:none}
+.es-G .es-plie .es-mes{margin-top:0;margin-bottom:12px}
+.es-G .es-plie .es-mes caption{display:none}
+/* ═══ H · Calendario de mes ═══ */
+.es-H .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-H .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-H .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-H .es-sub{opacity:.95}
+.es-H .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-H .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-H .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-H .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-H .es-foto{height:150px;border-radius:14px}
+.es-H .es-suite-txt{padding-top:10px}
+.es-H .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-H .es-cal{padding-left:10px;padding-right:10px}
+.es-H .es-cal>h2,.es-H .es-cal>.es-nota,.es-H .es-cal>.es-meses,.es-H .es-mes caption{padding-left:6px;padding-right:6px}
+.es-H .es-pie,.es-C .es-pie{padding-bottom:86px}
+.es-H .es-ir,.es-C .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+.es-H.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-H.es-ancha .es-sec{padding:20px}
+.es-H.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-H.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-H .es-mes th,.es-H .es-mes td{padding:6px 5px}
+.es-H .es-mes td{text-align:center}
+.es-H .es-mes thead th{position:sticky;top:0;z-index:2;background:var(--card);text-align:center}
+.es-H .es-mes thead th:first-child{text-align:left}
+.es-H .es-libre{font-weight:600}
+.es-H .es-ocupada{color:var(--ink3);font-size:12px}
+.es-H .es-consultar{color:var(--lava-t)}
+.es-H .es-sinprecio{font-size:12px}
+.es-H .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-H .es-lun>*{border-top-color:var(--linea2)}
+.es-H .es-meses{display:none}
+.es-H .es-cal>.es-nota+.es-nota{margin-top:2px}
+.es-H .es-cal>.es-nota{padding-left:6px;padding-right:6px}
+.es-rej{width:100%;margin-top:18px;table-layout:fixed;border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums}
+.es-rej caption{caption-side:top;text-align:left;padding:0 3px 6px}
+.es-rej thead th{padding:2px 0 4px;font-size:11.5px;font-weight:600;color:var(--ink2);text-align:center}
+.es-rej thead th:nth-child(5),.es-rej thead th:nth-child(6){color:var(--lava-t);font-weight:700}
+.es-rej td{height:48px;padding:0;border-radius:10px;text-align:center;vertical-align:middle;font-size:11.5px;line-height:1.25}
+.es-rej td b{display:block;font-size:14px;font-weight:700;color:var(--ink)}
+.es-rej td a{display:block;padding:6px 0;color:inherit;text-decoration:none;cursor:pointer}
+.es-rej .es-r-libre span{color:var(--oro-t);font-weight:700}
+.es-rej .es-r-llena{background:var(--hund)}
+.es-rej .es-r-llena b{color:var(--ink3);font-weight:400}
+.es-rej .es-r-llena span{font-size:9.5px;color:var(--ink3)}
+.es-rej .es-r-cons span{font-size:9.5px;color:var(--lava-t);font-weight:700}
+.es-rej .es-r-fuera b{color:var(--linea2);font-weight:400}
+.es-H .es-ap{margin-top:30px;padding:20px 6px 0;border-top:1px solid var(--linea2);font-size:18px}
+.es-H .es-mes{font-size:12.5px}
+
+/* ═══ I · Calendario de mes, tabla recogida ═══ */
+.es-I .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-I .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-I .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-I .es-sub{opacity:.95}
+.es-I .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-I .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-I .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-I .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-I .es-foto{height:150px;border-radius:14px}
+.es-I .es-suite-txt{padding-top:10px}
+.es-I .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-I .es-cal{padding-left:10px;padding-right:10px}
+.es-I .es-cal>h2,.es-I .es-cal>.es-nota,.es-I .es-cal>.es-meses,.es-I .es-mes caption{padding-left:6px;padding-right:6px}
+.es-I .es-pie,.es-C .es-pie{padding-bottom:86px}
+.es-I .es-ir,.es-C .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+.es-I.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-I.es-ancha .es-sec{padding:20px}
+.es-I.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-I.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-I .es-mes th,.es-I .es-mes td{padding:6px 5px}
+.es-I .es-mes td{text-align:center}
+.es-I .es-mes thead th{position:sticky;top:0;z-index:2;background:var(--card);text-align:center}
+.es-I .es-mes thead th:first-child{text-align:left}
+.es-I .es-libre{font-weight:600}
+.es-I .es-ocupada{color:var(--ink3);font-size:12px}
+.es-I .es-consultar{color:var(--lava-t)}
+.es-I .es-sinprecio{font-size:12px}
+.es-I .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-I .es-lun>*{border-top-color:var(--linea2)}
+.es-I .es-cab{background:var(--banda);color:var(--crema);overflow:hidden}
+.es-I .es-cab::before{content:"";position:absolute;width:120px;height:120px;right:-46px;top:-58px;border-radius:50%;background:var(--sol)}
+.es-I .es-cab .es-eti{color:inherit;opacity:.92;margin-top:18px}
+.es-I .es-sub{opacity:.95}
+.es-I .es-idioma{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,246,236,.5);background:rgba(74,22,60,.5);font-size:13px}
+.es-I .es-cuerpo{display:flex;flex-direction:column;gap:16px;padding:16px 14px 8px}
+.es-I .es-sec{background:var(--card);border-radius:22px;box-shadow:inset 0 0 0 1px var(--linea),var(--sombra);padding:16px}
+.es-I .es-sec>h2{font-size:21px;margin-bottom:12px}
+.es-I .es-foto{height:150px;border-radius:14px}
+.es-I .es-suite-txt{padding-top:10px}
+.es-I .es-suite+.es-suite{border-top:1px solid var(--linea);padding-top:14px}
+.es-I .es-cal{padding-left:10px;padding-right:10px}
+.es-I .es-cal>h2,.es-I .es-cal>.es-nota,.es-I .es-cal>.es-meses,.es-I .es-mes caption{padding-left:6px;padding-right:6px}
+.es-I .es-pie,.es-C .es-pie{padding-bottom:86px}
+.es-I .es-ir,.es-C .es-ir{position:fixed;z-index:5;left:14px;right:14px;bottom:12px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:17px;background:linear-gradient(120deg,var(--ciruela),var(--ciruela2));color:var(--crema);font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 26px -12px rgba(138,28,82,.9),0 0 0 3px rgba(243,235,221,.9)}
+.es-I.es-ancha .es-cab::before{width:220px;height:220px;right:-70px;top:-120px}
+.es-I.es-ancha .es-sec{padding:20px}
+.es-I.es-ancha .es-suite+.es-suite{border-top:0;padding-top:0}
+.es-I.es-ancha .es-cal{padding-left:14px;padding-right:14px}
+.es-I .es-mes th,.es-I .es-mes td{padding:6px 5px}
+.es-I .es-mes td{text-align:center}
+.es-I .es-mes thead th{position:sticky;top:0;z-index:2;background:var(--card);text-align:center}
+.es-I .es-mes thead th:first-child{text-align:left}
+.es-I .es-libre{font-weight:600}
+.es-I .es-ocupada{color:var(--ink3);font-size:12px}
+.es-I .es-consultar{color:var(--lava-t)}
+.es-I .es-sinprecio{font-size:12px}
+.es-I .es-fs .es-sem{color:var(--lava-t);font-weight:700}
+.es-I .es-lun>*{border-top-color:var(--linea2)}
+.es-I .es-cal>.es-nota+.es-nota{margin-top:2px}
+.es-I .es-cal>.es-nota{padding-left:6px;padding-right:6px}
+.es-I .es-mes{font-size:12.5px}
+.es-I .es-todo{margin-top:26px;border-top:1px solid var(--linea2);border-bottom:1px solid var(--linea2)}
+.es-I .es-todo>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:0 6px;cursor:pointer;list-style:none}
+.es-I .es-todo>summary::-webkit-details-marker{display:none}
+.es-I .es-plie-n{font-family:var(--tit);font-weight:750;font-size:16.5px;letter-spacing:-.02em}
+.es-I .es-plie-ver{flex:none;font-size:13px;font-weight:650;color:var(--ciruela2)}
+.es-I .es-todo[open] .es-plie-ver{display:none}
+.es-I .es-todo[open]{padding-bottom:12px}
+.es-I .es-todo .es-meses{margin-top:0;padding:0 6px}
+
+html,body{margin:0;padding:0;background:#F3EBDD}
+.es{--tit:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.mu-aviso{margin:0;padding:10px 16px;background:#2B1D16;color:#FFF6EC;font:13px/1.4 system-ui,sans-serif;text-align:center}
+@media (min-width:600px){body>.es{max-width:480px;margin:0 auto}.es .es-ir{position:static}}
+</style>
+</head>
+<body>
+<p class="mu-aviso">Página de muestra para una prueba técnica. El alojamiento, los precios y las fechas son inventados: aquí no se puede reservar.</p>
+<div class="es es-I">
+<header class="es-cab"><div class="es-cab-in">
+<p class="es-marca"><a>‹ Suites Muestra</a><a class="es-idioma" lang="en">English</a></p>
+<p class="es-eti">Villa Ejemplo (España) · Reserva directa</p>
+<h1 class="es-t">Suites Muestra Puerto</h1>
+<p class="es-sub">3 suites · de 2 a 4 personas · Calle de ejemplo, 12</p>
+<p class="es-ir-p"><a class="es-ir" href="#m-reservar">Elegir fechas y ver precio</a></p>
+</div></header>
+<div class="es-cuerpo">
+<section class="es-sec es-quien" id="m-suites">
+<h2 class="es-t">Las suites</h2>
+<ul class="es-suites">
+<li class="es-suite">
+<div class="es-foto es-f1" role="img" aria-label="Foto de la ficha"><span>Foto de la ficha</span></div>
+<div class="es-suite-txt">
+<h3 class="es-t">Suite Dúplex</h3>
+<p class="es-datos">2 personas · 42 m²</p>
+<p class="es-resumen">Dos plantas: salón y cocina abajo, dormitorio arriba.</p>
+<ul class="es-chips"><li>Cocina equipada</li><li>Aire acondicionado</li><li>Wifi</li><li>Lavadora</li></ul>
+</div>
+</li>
+<li class="es-suite">
+<div class="es-foto es-f2" role="img" aria-label="Foto de la ficha"><span>Foto de la ficha</span></div>
+<div class="es-suite-txt">
+<h3 class="es-t">Suite familiar</h3>
+<p class="es-datos">4 personas · 55 m²</p>
+<p class="es-resumen">Dos dormitorios y un salón con sofá. Pensada para familias.</p>
+<ul class="es-chips"><li>Cocina equipada</li><li>Dos baños</li><li>Wifi</li><li>Cuna si se pide</li></ul>
+</div>
+</li>
+<li class="es-suite">
+<div class="es-foto es-f3" role="img" aria-label="Foto de la ficha"><span>Foto de la ficha</span></div>
+<div class="es-suite-txt">
+<h3 class="es-t">Suite vistas al mar</h3>
+<p class="es-datos">2 personas · 36 m²</p>
+<p class="es-resumen">Un dormitorio con balcón al puerto. La más tranquila de la casa.</p>
+<ul class="es-chips"><li>Balcón</li><li>Aire acondicionado</li><li>Wifi</li><li>Cafetera</li></ul>
+</div>
+</li>
+</ul>
+<div class="es-donde">
+<h3>Cómo llegar</h3>
+<ul class="es-lista"><li>A 8 minutos a pie de la estación de tren.</li><li>Parada de autobús a 100 metros.</li></ul>
+<h3>Aparcamiento</h3>
+<p>Aparcamiento público de pago a 200 metros.</p>
+</div>
+</section>
+<div class="es-lado">
+<section class="es-sec es-reservar" id="m-reservar">
+<h2 class="es-t">Cómo reservar</h2>
+<form class="es-form">
+<label class="es-campo"><span class="es-eti">Llegada</span><input class="es-input" type="date" value="2026-12-25"></label>
+<label class="es-campo"><span class="es-eti">Salida</span><input class="es-input" type="date" value="2026-12-27"></label>
+<label class="es-campo es-pax"><span class="es-eti">Personas</span><select class="es-input"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<button class="es-btn" type="button">Ver precio y reservar</button>
+</form>
+<p class="es-patron">O abre esta dirección cambiando las fechas y las personas:</p>
+<p class="es-url">https://example.com/reservar/?book=1&amp;in=2026-12-25&amp;out=2026-12-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1</p>
+</section>
+<section class="es-sec es-cond" id="m-condiciones">
+<h2 class="es-t">Condiciones</h2>
+<ul class="es-lista">
+<li>Entrada desde las 16:00. Salida hasta las 11:00.</li>
+<li>Cancelación gratis hasta 14 días antes de la llegada.</li>
+<li>Tarifa no reembolsable, un 10 % más barata.</li>
+<li>El precio es por suite y noche, igual para cualquier número de personas hasta su capacidad.</li>
+</ul>
+<h3>Normas de la casa</h3>
+<ul class="es-lista"><li>No se admiten fiestas.</li><li>No se fuma dentro de la suite.</li><li>Silencio de 23:00 a 8:00.</li></ul>
+</section>
+</div>
+<section class="es-sec es-estancias" id="m-findes">
+<h2 class="es-t">Próximos fines de semana</h2>
+<p class="es-nota">De viernes a domingo, dos noches. El precio es el total de la estancia.</p>
+<ol class="es-estancias-l">
+<li class="es-estancia es-nuevo">
+<p class="es-e-que"><b class="es-n">11–13 dic</b><span class="es-e-sep"> · </span>Suite Dúplex · 2 personas</p>
+<p class="es-e-total es-n">162,00 €</p>
+<p class="es-e-cancela es-ya">ya sin cancelación gratis</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-11&amp;out=2026-12-13&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=5">Reservar</a></p>
+</li>
+<li class="es-estancia es-lleno es-nuevo"><p class="es-e-que"><b class="es-n">18–20 dic</b> · completo</p></li>
+<li class="es-estancia es-nuevo">
+<p class="es-e-que"><b class="es-n">25–27 dic</b><span class="es-e-sep"> · </span>Suite Dúplex · 2 personas</p>
+<p class="es-e-total es-n">203,00 €</p>
+<p class="es-e-cancela">cancelación gratis hasta el 10 dic</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-25&amp;out=2026-12-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=5">Reservar</a></p>
+</li>
+<li class="es-estancia">
+<p class="es-e-que"><b class="es-n">25–27 dic</b><span class="es-e-sep"> · </span>Suite familiar · 4 personas</p>
+<p class="es-e-total es-n">271,00 €</p>
+<p class="es-e-cancela">cancelación gratis hasta el 10 dic</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-25&amp;out=2026-12-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=6">Reservar</a></p>
+</li>
+<li class="es-estancia es-nuevo">
+<p class="es-e-que"><b class="es-n">1–3 ene</b><span class="es-e-sep"> · </span>Suite Dúplex · 2 personas</p>
+<p class="es-e-total es-n">203,00 €</p>
+<p class="es-e-cancela">cancelación gratis hasta el 17 dic</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-01&amp;out=2027-01-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=5">Reservar</a></p>
+</li>
+<li class="es-estancia">
+<p class="es-e-que"><b class="es-n">1–3 ene</b><span class="es-e-sep"> · </span>Suite vistas al mar · 2 personas</p>
+<p class="es-e-total es-n">228,00 €</p>
+<p class="es-e-cancela">cancelación gratis hasta el 17 dic</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-01&amp;out=2027-01-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=7">Reservar</a></p>
+</li>
+<li class="es-estancia es-nuevo">
+<p class="es-e-que"><b class="es-n">8–10 ene</b><span class="es-e-sep"> · </span>Suite vistas al mar · 2 personas</p>
+<p class="es-e-total es-n">167,00 €</p>
+<p class="es-e-cancela">cancelación gratis hasta el 24 dic</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-08&amp;out=2027-01-10&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=7">Reservar</a></p>
+</li>
+<li class="es-estancia es-nuevo">
+<p class="es-e-que"><b class="es-n">15–17 ene</b><span class="es-e-sep"> · </span>Suite vistas al mar · 2 personas</p>
+<p class="es-e-total es-n">167,00 €</p>
+<p class="es-e-cancela">cancelación gratis hasta el 31 dic</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-15&amp;out=2027-01-17&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=7">Reservar</a></p>
+</li>
+<li class="es-estancia es-nuevo">
+<p class="es-e-que"><b class="es-n">22–24 ene</b><span class="es-e-sep"> · </span>Suite familiar · 4 personas</p>
+<p class="es-e-total es-n">200,00 €</p>
+<p class="es-e-cancela">cancelación gratis hasta el 7 ene</p>
+<p class="es-e-ir"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-22&amp;out=2027-01-24&amp;pax=2&amp;src=ia-pagina&amp;busca=1&amp;suite=6">Reservar</a></p>
+</li>
+<li class="es-estancia es-lleno es-nuevo"><p class="es-e-que"><b class="es-n">29–31 ene</b> · completo</p></li>
+</ol>
+</section>
+<section class="es-sec es-cal" id="m-calendario">
+<h2 class="es-t">Noche a noche</h2>
+<p class="es-nota">Cada fecha es la noche que empieza ese día.</p>
+<p class="es-nota">En cada día, el precio más bajo entre las suites libres. Toca un día para ver el precio y reservar.</p>
+<div class="es-rejillas">
+<table class="es-rej" id="m-r-2026-12">
+<caption><span class="es-mes-n">Diciembre 2026</span></caption>
+<thead><tr><th scope="col">lun</th><th scope="col">mar</th><th scope="col">mié</th><th scope="col">jue</th><th scope="col">vie</th><th scope="col">sáb</th><th scope="col">dom</th></tr></thead>
+<tbody>
+<tr><td class="es-r-fuera"><b>7</b></td><td class="es-r-fuera"><b>8</b></td><td class="es-r-fuera"><b>9</b></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-10&amp;out=2026-12-11&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>10</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-11&amp;out=2026-12-12&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>11</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-12&amp;out=2026-12-13&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>12</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-13&amp;out=2026-12-14&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>13</b> <span>70 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-14&amp;out=2026-12-15&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>14</b> <span>70 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-15&amp;out=2026-12-16&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>15</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-16&amp;out=2026-12-17&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>16</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-17&amp;out=2026-12-18&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>17</b> <span>62 €</span></a></td><td class="es-r-llena"><b>18</b> <span>completo</span></td><td class="es-r-llena"><b>19</b> <span>completo</span></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-20&amp;out=2026-12-21&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>20</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-21&amp;out=2026-12-22&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>21</b> <span>70 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-22&amp;out=2026-12-23&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>22</b> <span>70 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-23&amp;out=2026-12-24&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>23</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-24&amp;out=2026-12-25&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>24</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-25&amp;out=2026-12-26&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>25</b> <span>98 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-26&amp;out=2026-12-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>26</b> <span>105 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-27&amp;out=2026-12-28&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>27</b> <span>78 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-28&amp;out=2026-12-29&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>28</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-29&amp;out=2026-12-30&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>29</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-30&amp;out=2026-12-31&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>30</b> <span>88 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2026-12-31&amp;out=2027-01-01&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>31</b> <span>88 €</span></a></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td></tr>
+</tbody></table><table class="es-rej" id="m-r-2027-01">
+<caption><span class="es-mes-n">Enero 2027</span></caption>
+<thead><tr><th scope="col">lun</th><th scope="col">mar</th><th scope="col">mié</th><th scope="col">jue</th><th scope="col">vie</th><th scope="col">sáb</th><th scope="col">dom</th></tr></thead>
+<tbody>
+<tr><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-01&amp;out=2027-01-02&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>1</b> <span>98 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-02&amp;out=2027-01-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>2</b> <span>105 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-03&amp;out=2027-01-04&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>3</b> <span>78 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-04&amp;out=2027-01-05&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>4</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-05&amp;out=2027-01-06&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>5</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-06&amp;out=2027-01-07&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>6</b> <span>70 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-07&amp;out=2027-01-08&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>7</b> <span>64 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-08&amp;out=2027-01-09&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>8</b> <span>81 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-09&amp;out=2027-01-10&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>9</b> <span>77 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-10&amp;out=2027-01-11&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>10</b> <span>57 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-11&amp;out=2027-01-12&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>11</b> <span>57 €</span></a></td><td class="es-r-cons"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-12&amp;out=2027-01-13&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>12</b> <span>consultar</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-13&amp;out=2027-01-14&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>13</b> <span>64 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-14&amp;out=2027-01-15&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>14</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-15&amp;out=2027-01-16&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>15</b> <span>81 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-16&amp;out=2027-01-17&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>16</b> <span>86 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-17&amp;out=2027-01-18&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>17</b> <span>57 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-18&amp;out=2027-01-19&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>18</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-19&amp;out=2027-01-20&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>19</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-20&amp;out=2027-01-21&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>20</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-21&amp;out=2027-01-22&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>21</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-22&amp;out=2027-01-23&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>22</b> <span>97 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-23&amp;out=2027-01-24&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>23</b> <span>86 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-24&amp;out=2027-01-25&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>24</b> <span>64 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-25&amp;out=2027-01-26&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>25</b> <span>64 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-26&amp;out=2027-01-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>26</b> <span>64 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-27&amp;out=2027-01-28&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>27</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-28&amp;out=2027-01-29&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>28</b> <span>77 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-01-29&amp;out=2027-01-30&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>29</b> <span>97 €</span></a></td><td class="es-r-llena"><b>30</b> <span>completo</span></td><td class="es-r-llena"><b>31</b> <span>completo</span></td></tr>
+</tbody></table><table class="es-rej" id="m-r-2027-02">
+<caption><span class="es-mes-n">Febrero 2027</span></caption>
+<thead><tr><th scope="col">lun</th><th scope="col">mar</th><th scope="col">mié</th><th scope="col">jue</th><th scope="col">vie</th><th scope="col">sáb</th><th scope="col">dom</th></tr></thead>
+<tbody>
+<tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-01&amp;out=2027-02-02&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>1</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-02&amp;out=2027-02-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>2</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-03&amp;out=2027-02-04&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>3</b> <span>64 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-04&amp;out=2027-02-05&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>4</b> <span>64 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-05&amp;out=2027-02-06&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>5</b> <span>72 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-06&amp;out=2027-02-07&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>6</b> <span>77 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-07&amp;out=2027-02-08&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>7</b> <span>64 €</span></a></td></tr><tr><td class="es-r-llena"><b>8</b> <span>completo</span></td><td class="es-r-llena"><b>9</b> <span>completo</span></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-10&amp;out=2027-02-11&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>10</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-11&amp;out=2027-02-12&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>11</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-12&amp;out=2027-02-13&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>12</b> <span>72 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-13&amp;out=2027-02-14&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>13</b> <span>77 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-14&amp;out=2027-02-15&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>14</b> <span>57 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-15&amp;out=2027-02-16&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>15</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-16&amp;out=2027-02-17&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>16</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-17&amp;out=2027-02-18&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>17</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-18&amp;out=2027-02-19&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>18</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-19&amp;out=2027-02-20&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>19</b> <span>72 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-20&amp;out=2027-02-21&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>20</b> <span>77 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-21&amp;out=2027-02-22&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>21</b> <span>57 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-22&amp;out=2027-02-23&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>22</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-23&amp;out=2027-02-24&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>23</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-24&amp;out=2027-02-25&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>24</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-25&amp;out=2027-02-26&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>25</b> <span>57 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-26&amp;out=2027-02-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>26</b> <span>72 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-27&amp;out=2027-02-28&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>27</b> <span>86 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-02-28&amp;out=2027-03-01&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>28</b> <span>64 €</span></a></td></tr>
+</tbody></table><table class="es-rej" id="m-r-2027-03">
+<caption><span class="es-mes-n">Marzo 2027</span></caption>
+<thead><tr><th scope="col">lun</th><th scope="col">mar</th><th scope="col">mié</th><th scope="col">jue</th><th scope="col">vie</th><th scope="col">sáb</th><th scope="col">dom</th></tr></thead>
+<tbody>
+<tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-01&amp;out=2027-03-02&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>1</b> <span>70 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-02&amp;out=2027-03-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>2</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-03&amp;out=2027-03-04&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>3</b> <span>70 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-04&amp;out=2027-03-05&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>4</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-05&amp;out=2027-03-06&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>5</b> <span>105 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-06&amp;out=2027-03-07&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>6</b> <span>94 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-07&amp;out=2027-03-08&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>7</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-08&amp;out=2027-03-09&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>8</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-09&amp;out=2027-03-10&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>9</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-10&amp;out=2027-03-11&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>10</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-11&amp;out=2027-03-12&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>11</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-12&amp;out=2027-03-13&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>12</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-13&amp;out=2027-03-14&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>13</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-14&amp;out=2027-03-15&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>14</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-15&amp;out=2027-03-16&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>15</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-16&amp;out=2027-03-17&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>16</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-17&amp;out=2027-03-18&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>17</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-18&amp;out=2027-03-19&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>18</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-19&amp;out=2027-03-20&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>19</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-20&amp;out=2027-03-21&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>20</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-21&amp;out=2027-03-22&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>21</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-22&amp;out=2027-03-23&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>22</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-23&amp;out=2027-03-24&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>23</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-24&amp;out=2027-03-25&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>24</b> <span>81 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-25&amp;out=2027-03-26&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>25</b> <span>81 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-26&amp;out=2027-03-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>26</b> <span>101 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-27&amp;out=2027-03-28&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>27</b> <span>109 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-28&amp;out=2027-03-29&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>28</b> <span>81 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-29&amp;out=2027-03-30&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>29</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-30&amp;out=2027-03-31&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>30</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-03-31&amp;out=2027-04-01&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>31</b> <span>62 €</span></a></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td></tr>
+</tbody></table><table class="es-rej" id="m-r-2027-04">
+<caption><span class="es-mes-n">Abril 2027</span></caption>
+<thead><tr><th scope="col">lun</th><th scope="col">mar</th><th scope="col">mié</th><th scope="col">jue</th><th scope="col">vie</th><th scope="col">sáb</th><th scope="col">dom</th></tr></thead>
+<tbody>
+<tr><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-01&amp;out=2027-04-02&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>1</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-02&amp;out=2027-04-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>2</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-03&amp;out=2027-04-04&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>3</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-04&amp;out=2027-04-05&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>4</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-05&amp;out=2027-04-06&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>5</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-06&amp;out=2027-04-07&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>6</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-07&amp;out=2027-04-08&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>7</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-08&amp;out=2027-04-09&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>8</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-09&amp;out=2027-04-10&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>9</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-10&amp;out=2027-04-11&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>10</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-11&amp;out=2027-04-12&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>11</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-12&amp;out=2027-04-13&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>12</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-13&amp;out=2027-04-14&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>13</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-14&amp;out=2027-04-15&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>14</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-15&amp;out=2027-04-16&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>15</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-16&amp;out=2027-04-17&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>16</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-17&amp;out=2027-04-18&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>17</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-18&amp;out=2027-04-19&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>18</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-19&amp;out=2027-04-20&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>19</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-20&amp;out=2027-04-21&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>20</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-21&amp;out=2027-04-22&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>21</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-22&amp;out=2027-04-23&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>22</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-23&amp;out=2027-04-24&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>23</b> <span>78 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-24&amp;out=2027-04-25&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>24</b> <span>84 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-25&amp;out=2027-04-26&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>25</b> <span>62 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-26&amp;out=2027-04-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>26</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-27&amp;out=2027-04-28&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>27</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-28&amp;out=2027-04-29&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>28</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-29&amp;out=2027-04-30&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>29</b> <span>62 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-04-30&amp;out=2027-05-01&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>30</b> <span>78 €</span></a></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td></tr>
+</tbody></table><table class="es-rej" id="m-r-2027-05">
+<caption><span class="es-mes-n">Mayo 2027</span></caption>
+<thead><tr><th scope="col">lun</th><th scope="col">mar</th><th scope="col">mié</th><th scope="col">jue</th><th scope="col">vie</th><th scope="col">sáb</th><th scope="col">dom</th></tr></thead>
+<tbody>
+<tr><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-01&amp;out=2027-05-02&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>1</b> <span>92 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-02&amp;out=2027-05-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>2</b> <span>68 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-03&amp;out=2027-05-04&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>3</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-04&amp;out=2027-05-05&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>4</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-05&amp;out=2027-05-06&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>5</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-06&amp;out=2027-05-07&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>6</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-07&amp;out=2027-05-08&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>7</b> <span>86 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-08&amp;out=2027-05-09&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>8</b> <span>92 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-09&amp;out=2027-05-10&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>9</b> <span>68 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-10&amp;out=2027-05-11&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>10</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-11&amp;out=2027-05-12&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>11</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-12&amp;out=2027-05-13&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>12</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-13&amp;out=2027-05-14&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>13</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-14&amp;out=2027-05-15&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>14</b> <span>86 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-15&amp;out=2027-05-16&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>15</b> <span>92 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-16&amp;out=2027-05-17&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>16</b> <span>68 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-17&amp;out=2027-05-18&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>17</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-18&amp;out=2027-05-19&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>18</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-19&amp;out=2027-05-20&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>19</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-20&amp;out=2027-05-21&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>20</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-21&amp;out=2027-05-22&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>21</b> <span>86 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-22&amp;out=2027-05-23&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>22</b> <span>92 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-23&amp;out=2027-05-24&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>23</b> <span>68 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-24&amp;out=2027-05-25&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>24</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-25&amp;out=2027-05-26&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>25</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-26&amp;out=2027-05-27&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>26</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-27&amp;out=2027-05-28&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>27</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-28&amp;out=2027-05-29&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>28</b> <span>97 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-29&amp;out=2027-05-30&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>29</b> <span>103 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-30&amp;out=2027-05-31&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>30</b> <span>77 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-05-31&amp;out=2027-06-01&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>31</b> <span>68 €</span></a></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td><td class="es-r-fuera"></td></tr>
+</tbody></table><table class="es-rej" id="m-r-2027-06">
+<caption><span class="es-mes-n">Junio 2027</span></caption>
+<thead><tr><th scope="col">lun</th><th scope="col">mar</th><th scope="col">mié</th><th scope="col">jue</th><th scope="col">vie</th><th scope="col">sáb</th><th scope="col">dom</th></tr></thead>
+<tbody>
+<tr><td class="es-r-fuera"></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-01&amp;out=2027-06-02&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>1</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-02&amp;out=2027-06-03&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>2</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-03&amp;out=2027-06-04&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>3</b> <span>68 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-04&amp;out=2027-06-05&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>4</b> <span>97 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-05&amp;out=2027-06-06&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>5</b> <span>103 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-06&amp;out=2027-06-07&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>6</b> <span>77 €</span></a></td></tr><tr><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-07&amp;out=2027-06-08&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>7</b> <span>92 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-08&amp;out=2027-06-09&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>8</b> <span>92 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-09&amp;out=2027-06-10&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>9</b> <span>92 €</span></a></td><td class="es-r-libre"><a href="https://example.com/reservar/?book=1&amp;in=2027-06-10&amp;out=2027-06-11&amp;pax=2&amp;src=ia-pagina&amp;busca=1"><b>10</b> <span>92 €</span></a></td><td class="es-r-fuera"><b>11</b></td><td class="es-r-fuera"><b>12</b></td><td class="es-r-fuera"><b>13</b></td></tr>
+</tbody></table>
+</div>
+
+<details class="es-plie es-todo" data-mira><summary><span class="es-plie-n">Todas las noches, suite por suite</span> <span class="es-plie-ver">ver la tabla</span></summary><nav class="es-meses" aria-label="Ir a un mes"><a href="#m-m-2026-12">dic 2026</a><a href="#m-m-2027-01">ene</a><a href="#m-m-2027-02">feb</a><a href="#m-m-2027-03">mar</a><a href="#m-m-2027-04">abr</a><a href="#m-m-2027-05">may</a><a href="#m-m-2027-06">jun</a></nav>
+<div class="es-tablas">
+<table class="es-mes es-de3" id="m-m-2026-12">
+<caption><span class="es-mes-n">Diciembre 2026</span> <span class="es-mes-c">· Suites Muestra Puerto</span></caption>
+<thead><tr><th scope="col">Noche</th><th scope="col">Suite Dúplex <small>2 personas</small></th><th scope="col">Suite familiar <small>4 personas</small></th><th scope="col">Suite vistas al mar <small>2 personas</small></th></tr></thead>
+<tbody>
+<tr id="m-n-2026-12-10"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">10</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2026-12-11" class="es-fs"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">11</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-12" class="es-fs"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">12</span> <span class="es-sem">sáb</span></th><td class="es-libre">84,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-13"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">13</span> <span class="es-sem">dom</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2026-12-14" class="es-lun"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">14</span> <span class="es-sem">lun</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2026-12-15"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">15</span> <span class="es-sem">mar</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">84,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-16"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">16</span> <span class="es-sem">mié</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">84,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-17"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">17</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-18" class="es-fs"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">18</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-19" class="es-fs"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">19</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-20"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">20</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-21" class="es-lun"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">21</span> <span class="es-sem">lun</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2026-12-22"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">22</span> <span class="es-sem">mar</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2026-12-23"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">23</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2026-12-24"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">24</span> <span class="es-sem">jue</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2026-12-25" class="es-fs"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">25</span> <span class="es-sem">vie</span></th><td class="es-libre">98,00 €</td><td class="es-libre">131,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-26" class="es-fs"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">26</span> <span class="es-sem">sáb</span></th><td class="es-libre">105,00 €</td><td class="es-libre">140,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-27"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">27</span> <span class="es-sem">dom</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-28" class="es-lun"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">28</span> <span class="es-sem">lun</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2026-12-29"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">29</span> <span class="es-sem">mar</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2026-12-30"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">30</span> <span class="es-sem">mié</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2026-12-31"><th scope="row"><span class="es-iso">2026-12-</span><span class="es-dia">31</span> <span class="es-sem">jue</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+</tbody></table>
+<table class="es-mes es-de3" id="m-m-2027-01">
+<caption><span class="es-mes-n">Enero 2027</span> <span class="es-mes-c">· Suites Muestra Puerto</span></caption>
+<thead><tr><th scope="col">Noche</th><th scope="col">Suite Dúplex <small>2 personas</small></th><th scope="col">Suite familiar <small>4 personas</small></th><th scope="col">Suite vistas al mar <small>2 personas</small></th></tr></thead>
+<tbody>
+<tr id="m-n-2027-01-01" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">01</span> <span class="es-sem">vie</span></th><td class="es-libre">98,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">110,00 €</td></tr>
+<tr id="m-n-2027-01-02" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">02</span> <span class="es-sem">sáb</span></th><td class="es-libre">105,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">118,00 €</td></tr>
+<tr id="m-n-2027-01-03"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">03</span> <span class="es-sem">dom</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2027-01-04" class="es-lun"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">04</span> <span class="es-sem">lun</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2027-01-05"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">05</span> <span class="es-sem">mar</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2027-01-06"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">06</span> <span class="es-sem">mié</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-01-07"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">07</span> <span class="es-sem">jue</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-08" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">08</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">81,00 €</td></tr>
+<tr id="m-n-2027-01-09" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">09</span> <span class="es-sem">sáb</span></th><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">86,00 €</td></tr>
+<tr id="m-n-2027-01-10"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">10</span> <span class="es-sem">dom</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-11" class="es-lun"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">11</span> <span class="es-sem">lun</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-12"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">12</span> <span class="es-sem">mar</span></th><td class="es-ocupada">ocupada</td><td class="es-consultar">consultar</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-13"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">13</span> <span class="es-sem">mié</span></th><td class="es-ocupada">ocupada</td><td class="es-consultar">consultar</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-14"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">14</span> <span class="es-sem">jue</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-15" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">15</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">81,00 €</td></tr>
+<tr id="m-n-2027-01-16" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">16</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">103,00 €</td><td class="es-libre">86,00 €</td></tr>
+<tr id="m-n-2027-01-17"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">17</span> <span class="es-sem">dom</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-18" class="es-lun"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">18</span> <span class="es-sem">lun</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-19"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">19</span> <span class="es-sem">mar</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-20"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">20</span> <span class="es-sem">mié</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-21"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">21</span> <span class="es-sem">jue</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-22" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">22</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">97,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-23" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">23</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">103,00 €</td><td class="es-libre">86,00 €</td></tr>
+<tr id="m-n-2027-01-24"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">24</span> <span class="es-sem">dom</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-25" class="es-lun"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">25</span> <span class="es-sem">lun</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-26"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">26</span> <span class="es-sem">mar</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-27"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">27</span> <span class="es-sem">mié</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-01-28"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">28</span> <span class="es-sem">jue</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-29" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">29</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">97,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-30" class="es-fs"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">30</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-01-31"><th scope="row"><span class="es-iso">2027-01-</span><span class="es-dia">31</span> <span class="es-sem">dom</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+</tbody></table>
+<table class="es-mes es-de3" id="m-m-2027-02">
+<caption><span class="es-mes-n">Febrero 2027</span> <span class="es-mes-c">· Suites Muestra Puerto</span></caption>
+<thead><tr><th scope="col">Noche</th><th scope="col">Suite Dúplex <small>2 personas</small></th><th scope="col">Suite familiar <small>4 personas</small></th><th scope="col">Suite vistas al mar <small>2 personas</small></th></tr></thead>
+<tbody>
+<tr id="m-n-2027-02-01" class="es-lun"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">01</span> <span class="es-sem">lun</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-02-02"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">02</span> <span class="es-sem">mar</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-03"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">03</span> <span class="es-sem">mié</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-04"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">04</span> <span class="es-sem">jue</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-05" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">05</span> <span class="es-sem">vie</span></th><td class="es-libre">72,00 €</td><td class="es-libre">97,00 €</td><td class="es-libre">81,00 €</td></tr>
+<tr id="m-n-2027-02-06" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">06</span> <span class="es-sem">sáb</span></th><td class="es-libre">77,00 €</td><td class="es-libre">103,00 €</td><td class="es-libre">86,00 €</td></tr>
+<tr id="m-n-2027-02-07"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">07</span> <span class="es-sem">dom</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-08" class="es-lun"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">08</span> <span class="es-sem">lun</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-02-09"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">09</span> <span class="es-sem">mar</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-02-10"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">10</span> <span class="es-sem">mié</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-02-11"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">11</span> <span class="es-sem">jue</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-02-12" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">12</span> <span class="es-sem">vie</span></th><td class="es-libre">72,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">81,00 €</td></tr>
+<tr id="m-n-2027-02-13" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">13</span> <span class="es-sem">sáb</span></th><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">86,00 €</td></tr>
+<tr id="m-n-2027-02-14"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">14</span> <span class="es-sem">dom</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-02-15" class="es-lun"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">15</span> <span class="es-sem">lun</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-02-16"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">16</span> <span class="es-sem">mar</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-17"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">17</span> <span class="es-sem">mié</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-18"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">18</span> <span class="es-sem">jue</span></th><td class="es-libre">57,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-19" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">19</span> <span class="es-sem">vie</span></th><td class="es-libre">72,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">81,00 €</td></tr>
+<tr id="m-n-2027-02-20" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">20</span> <span class="es-sem">sáb</span></th><td class="es-libre">77,00 €</td><td class="es-libre">103,00 €</td><td class="es-libre">86,00 €</td></tr>
+<tr id="m-n-2027-02-21"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">21</span> <span class="es-sem">dom</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-22" class="es-lun"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">22</span> <span class="es-sem">lun</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-23"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">23</span> <span class="es-sem">mar</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-24"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">24</span> <span class="es-sem">mié</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-25"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">25</span> <span class="es-sem">jue</span></th><td class="es-libre">57,00 €</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+<tr id="m-n-2027-02-26" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">26</span> <span class="es-sem">vie</span></th><td class="es-libre">72,00 €</td><td class="es-libre">97,00 €</td><td class="es-libre">81,00 €</td></tr>
+<tr id="m-n-2027-02-27" class="es-fs"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">27</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">103,00 €</td><td class="es-libre">86,00 €</td></tr>
+<tr id="m-n-2027-02-28"><th scope="row"><span class="es-iso">2027-02-</span><span class="es-dia">28</span> <span class="es-sem">dom</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td><td class="es-libre">64,00 €</td></tr>
+</tbody></table>
+<table class="es-mes es-de3" id="m-m-2027-03">
+<caption><span class="es-mes-n">Marzo 2027</span> <span class="es-mes-c">· Suites Muestra Puerto</span></caption>
+<thead><tr><th scope="col">Noche</th><th scope="col">Suite Dúplex <small>2 personas</small></th><th scope="col">Suite familiar <small>4 personas</small></th><th scope="col">Suite vistas al mar <small>2 personas</small></th></tr></thead>
+<tbody>
+<tr id="m-n-2027-03-01" class="es-lun"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">01</span> <span class="es-sem">lun</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-02"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">02</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-03"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">03</span> <span class="es-sem">mié</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-04"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">04</span> <span class="es-sem">jue</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">84,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-03-05" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">05</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">105,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-03-06" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">06</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">112,00 €</td><td class="es-libre">94,00 €</td></tr>
+<tr id="m-n-2027-03-07"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">07</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-08" class="es-lun"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">08</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-09"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">09</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-10"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">10</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-11"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">11</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-03-12" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">12</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-03-13" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">13</span> <span class="es-sem">sáb</span></th><td class="es-libre">84,00 €</td><td class="es-libre">112,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-03-14"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">14</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-03-15" class="es-lun"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">15</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-03-16"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">16</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-17"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">17</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-18"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">18</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-19" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">19</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2027-03-20" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">20</span> <span class="es-sem">sáb</span></th><td class="es-libre">84,00 €</td><td class="es-libre">112,00 €</td><td class="es-libre">94,00 €</td></tr>
+<tr id="m-n-2027-03-21"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">21</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-22" class="es-lun"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">22</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-23"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">23</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-24"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">24</span> <span class="es-sem">mié</span></th><td class="es-libre">81,00 €</td><td class="es-libre">109,00 €</td><td class="es-libre">91,00 €</td></tr>
+<tr id="m-n-2027-03-25"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">25</span> <span class="es-sem">jue</span></th><td class="es-libre">81,00 €</td><td class="es-libre">109,00 €</td><td class="es-libre">91,00 €</td></tr>
+<tr id="m-n-2027-03-26" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">26</span> <span class="es-sem">vie</span></th><td class="es-libre">101,00 €</td><td class="es-libre">137,00 €</td><td class="es-libre">114,00 €</td></tr>
+<tr id="m-n-2027-03-27" class="es-fs"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">27</span> <span class="es-sem">sáb</span></th><td class="es-libre">109,00 €</td><td class="es-libre">146,00 €</td><td class="es-libre">122,00 €</td></tr>
+<tr id="m-n-2027-03-28"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">28</span> <span class="es-sem">dom</span></th><td class="es-libre">81,00 €</td><td class="es-libre">109,00 €</td><td class="es-libre">91,00 €</td></tr>
+<tr id="m-n-2027-03-29" class="es-lun"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">29</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-30"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">30</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-03-31"><th scope="row"><span class="es-iso">2027-03-</span><span class="es-dia">31</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+</tbody></table>
+<table class="es-mes es-de3" id="m-m-2027-04">
+<caption><span class="es-mes-n">Abril 2027</span> <span class="es-mes-c">· Suites Muestra Puerto</span></caption>
+<thead><tr><th scope="col">Noche</th><th scope="col">Suite Dúplex <small>2 personas</small></th><th scope="col">Suite familiar <small>4 personas</small></th><th scope="col">Suite vistas al mar <small>2 personas</small></th></tr></thead>
+<tbody>
+<tr id="m-n-2027-04-01"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">01</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-02" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">02</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2027-04-03" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">03</span> <span class="es-sem">sáb</span></th><td class="es-libre">84,00 €</td><td class="es-libre">112,00 €</td><td class="es-libre">94,00 €</td></tr>
+<tr id="m-n-2027-04-04"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">04</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-05" class="es-lun"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">05</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-06"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">06</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-07"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">07</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-08"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">08</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-04-09" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">09</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-04-10" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">10</span> <span class="es-sem">sáb</span></th><td class="es-libre">84,00 €</td><td class="es-libre">112,00 €</td><td class="es-libre">94,00 €</td></tr>
+<tr id="m-n-2027-04-11"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">11</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-12" class="es-lun"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">12</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-13"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">13</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-14"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">14</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-15"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">15</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-16" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">16</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2027-04-17" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">17</span> <span class="es-sem">sáb</span></th><td class="es-libre">84,00 €</td><td class="es-libre">112,00 €</td><td class="es-libre">94,00 €</td></tr>
+<tr id="m-n-2027-04-18"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">18</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-19" class="es-lun"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">19</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-20"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">20</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-21"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">21</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-22"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">22</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-23" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">23</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-libre">105,00 €</td><td class="es-libre">88,00 €</td></tr>
+<tr id="m-n-2027-04-24" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">24</span> <span class="es-sem">sáb</span></th><td class="es-libre">84,00 €</td><td class="es-libre">112,00 €</td><td class="es-libre">94,00 €</td></tr>
+<tr id="m-n-2027-04-25"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">25</span> <span class="es-sem">dom</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-26" class="es-lun"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">26</span> <span class="es-sem">lun</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-27"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">27</span> <span class="es-sem">mar</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-28"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">28</span> <span class="es-sem">mié</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-29"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">29</span> <span class="es-sem">jue</span></th><td class="es-libre">62,00 €</td><td class="es-libre">84,00 €</td><td class="es-libre">70,00 €</td></tr>
+<tr id="m-n-2027-04-30" class="es-fs"><th scope="row"><span class="es-iso">2027-04-</span><span class="es-dia">30</span> <span class="es-sem">vie</span></th><td class="es-libre">78,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">88,00 €</td></tr>
+</tbody></table>
+<table class="es-mes es-de3" id="m-m-2027-05">
+<caption><span class="es-mes-n">Mayo 2027</span> <span class="es-mes-c">· Suites Muestra Puerto</span></caption>
+<thead><tr><th scope="col">Noche</th><th scope="col">Suite Dúplex <small>2 personas</small></th><th scope="col">Suite familiar <small>4 personas</small></th><th scope="col">Suite vistas al mar <small>2 personas</small></th></tr></thead>
+<tbody>
+<tr id="m-n-2027-05-01" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">01</span> <span class="es-sem">sáb</span></th><td class="es-libre">92,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">103,00 €</td></tr>
+<tr id="m-n-2027-05-02"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">02</span> <span class="es-sem">dom</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-03" class="es-lun"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">03</span> <span class="es-sem">lun</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-04"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">04</span> <span class="es-sem">mar</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-05"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">05</span> <span class="es-sem">mié</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-06"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">06</span> <span class="es-sem">jue</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-07" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">07</span> <span class="es-sem">vie</span></th><td class="es-libre">86,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">97,00 €</td></tr>
+<tr id="m-n-2027-05-08" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">08</span> <span class="es-sem">sáb</span></th><td class="es-libre">92,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">103,00 €</td></tr>
+<tr id="m-n-2027-05-09"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">09</span> <span class="es-sem">dom</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-10" class="es-lun"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">10</span> <span class="es-sem">lun</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-11"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">11</span> <span class="es-sem">mar</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-12"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">12</span> <span class="es-sem">mié</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-13"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">13</span> <span class="es-sem">jue</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-14" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">14</span> <span class="es-sem">vie</span></th><td class="es-libre">86,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">97,00 €</td></tr>
+<tr id="m-n-2027-05-15" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">15</span> <span class="es-sem">sáb</span></th><td class="es-libre">92,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">103,00 €</td></tr>
+<tr id="m-n-2027-05-16"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">16</span> <span class="es-sem">dom</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-17" class="es-lun"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">17</span> <span class="es-sem">lun</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-18"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">18</span> <span class="es-sem">mar</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-19"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">19</span> <span class="es-sem">mié</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-20"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">20</span> <span class="es-sem">jue</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-21" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">21</span> <span class="es-sem">vie</span></th><td class="es-libre">86,00 €</td><td class="es-libre">116,00 €</td><td class="es-libre">97,00 €</td></tr>
+<tr id="m-n-2027-05-22" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">22</span> <span class="es-sem">sáb</span></th><td class="es-libre">92,00 €</td><td class="es-libre">123,00 €</td><td class="es-libre">103,00 €</td></tr>
+<tr id="m-n-2027-05-23"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">23</span> <span class="es-sem">dom</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-24" class="es-lun"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">24</span> <span class="es-sem">lun</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-25"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">25</span> <span class="es-sem">mar</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-26"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">26</span> <span class="es-sem">mié</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-27"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">27</span> <span class="es-sem">jue</span></th><td class="es-libre">68,00 €</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-28" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">28</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">97,00 €</td></tr>
+<tr id="m-n-2027-05-29" class="es-fs"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">29</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">103,00 €</td></tr>
+<tr id="m-n-2027-05-30"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">30</span> <span class="es-sem">dom</span></th><td class="es-ocupada">ocupada</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-05-31" class="es-lun"><th scope="row"><span class="es-iso">2027-05-</span><span class="es-dia">31</span> <span class="es-sem">lun</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+</tbody></table>
+<table class="es-mes es-de3" id="m-m-2027-06">
+<caption><span class="es-mes-n">Junio 2027</span> <span class="es-mes-c">· Suites Muestra Puerto</span></caption>
+<thead><tr><th scope="col">Noche</th><th scope="col">Suite Dúplex <small>2 personas</small></th><th scope="col">Suite familiar <small>4 personas</small></th><th scope="col">Suite vistas al mar <small>2 personas</small></th></tr></thead>
+<tbody>
+<tr id="m-n-2027-06-01"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">01</span> <span class="es-sem">mar</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-06-02"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">02</span> <span class="es-sem">mié</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-06-03"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">03</span> <span class="es-sem">jue</span></th><td class="es-libre">68,00 €</td><td class="es-ocupada">ocupada</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-06-04" class="es-fs"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">04</span> <span class="es-sem">vie</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">116,00 €</td><td class="es-libre">97,00 €</td></tr>
+<tr id="m-n-2027-06-05" class="es-fs"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">05</span> <span class="es-sem">sáb</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">123,00 €</td><td class="es-libre">103,00 €</td></tr>
+<tr id="m-n-2027-06-06"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">06</span> <span class="es-sem">dom</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">92,00 €</td><td class="es-libre">77,00 €</td></tr>
+<tr id="m-n-2027-06-07" class="es-lun"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">07</span> <span class="es-sem">lun</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">92,00 €</td><td class="es-ocupada">ocupada</td></tr>
+<tr id="m-n-2027-06-08"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">08</span> <span class="es-sem">mar</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">92,00 €</td><td class="es-sinprecio">libre, precio a consultar</td></tr>
+<tr id="m-n-2027-06-09"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">09</span> <span class="es-sem">mié</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">92,00 €</td><td class="es-sinprecio">libre, precio a consultar</td></tr>
+<tr id="m-n-2027-06-10"><th scope="row"><span class="es-iso">2027-06-</span><span class="es-dia">10</span> <span class="es-sem">jue</span></th><td class="es-ocupada">ocupada</td><td class="es-libre">92,00 €</td><td class="es-sinprecio">libre, precio a consultar</td></tr>
+</tbody></table>
+</div></details>
+</section>
+</div>
+<footer class="es-pie">
+<p>Actualizado el 10 de diciembre de 2026 a las 18:42 (hora de Madrid). El precio y la disponibilidad definitivos son los del momento de reservar.</p>
+<p><a class="es-enl" lang="en">English version</a></p>
+</footer>
+</div>
+</body>
+</html>
